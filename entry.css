@@ -18,3 +18,8 @@ html,body,#root{margin:0;min-height:100%}body{background:#fff}.se-page{margin:-2
 .se-banner{min-height:240px;padding:20px 16px 30px;background-color:#0b0b0c;background-image:radial-gradient(120% 140% at 85% 0%,rgba(201,162,39,.20) 0%,rgba(201,162,39,.05) 40%,transparent 70%),repeating-linear-gradient(135deg,rgba(243,215,122,.045) 0 1px,transparent 1px 22px);background-size:auto;border-bottom:1px solid #3a321a;box-shadow:inset 0 -40px 60px -40px #00000099}
 .se-bannertext{padding:56px 24px 0}
 .se-btn{gap:8px}
+
+.se-thumbs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.se-thumbs .se-thumb{width:calc((100% - 20px)/3)}
+@media(min-width:768px){.se-thumbs{gap:14px}.se-thumbs .se-thumb{width:calc((100% - 42px)/4)}}
+.se-thumb img[src*="/og/poster-"]{object-position:top}
